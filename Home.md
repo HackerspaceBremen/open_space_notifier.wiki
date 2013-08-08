@@ -1,0 +1,1 @@
+Welcome to the hshb_notifier_be wiki!
