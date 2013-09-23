@@ -14,3 +14,5 @@ Add the folowing to the "Exclusion patterns":
 `src/main/webapp/javascripts/foundation/*.js`
 
 `src/main/webapp/javascripts/vendor/*.js`
+
+`target/**`
