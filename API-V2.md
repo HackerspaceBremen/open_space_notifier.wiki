@@ -67,6 +67,7 @@ The webinterface can be accessed with the url hackerspacehb.appspot.com
 All responses will be json values. This json objects can have different keys
 
 | **JSON-Key** | **Description** |
+--- | ---
 | SUCCESS | The value behind this key is typically that the request was successful |
 | RESULT | The value behind this key describes the result of the request. This could be a json how the status of the space is now (calling /status) |
 | ERROR | The value behind this key gives a short explanation, what went wrong |
