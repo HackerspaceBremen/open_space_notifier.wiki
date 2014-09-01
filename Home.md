@@ -5,3 +5,8 @@ Welcome to the wiki of the project hshb_notifier_be! Here we will guide you how 
 
 * [v2](https://github.com/HackerspaceBremen/open_space_notifier/wiki/API-V2)
 * [v3](https://github.com/HackerspaceBremen/open_space_notifier/wiki/API-V3)
+
+## HOW-TOs
+
+* [Customize for own backend](https://github.com/HackerspaceBremen/open_space_notifier/wiki/HOW-TO:-Customize-for-own-backend)
+* [Setup your development environment](https://github.com/HackerspaceBremen/open_space_notifier/wiki/HOW-TO:-Set-up-your-development-environment)
