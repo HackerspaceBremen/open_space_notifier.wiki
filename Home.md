@@ -4,3 +4,4 @@ Welcome to the wiki of the project hshb_notifier_be! Here we will guide you how 
 ## API
 
 * [v2](https://github.com/HackerspaceBremen/open_space_notifier/wiki/API-V2)
+* [v3](https://github.com/HackerspaceBremen/open_space_notifier/wiki/API-V3)
