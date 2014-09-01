@@ -1,1 +1,6 @@
 Welcome to the wiki of the project hshb_notifier_be! Here we will guide you how to set up the project and how to customize it, so you could have a open space notifier backend on your own.
+
+
+## API
+
+* [v2](https://github.com/HackerspaceBremen/open_space_notifier/wiki/API-V2)
