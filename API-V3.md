@@ -1,3 +1,3 @@
-API v3 is not implemented yet. It is planned to use (Google Cloud Endpoints)[https://developers.google.com/appengine/docs/java/endpoints/] which generates client libraries for android, iOS and JavaScript, an api documentation and a rest api.
+API v3 is not implemented yet. It is planned to use [Google Cloud Endpoints](https://developers.google.com/appengine/docs/java/endpoints/) which generates client libraries for android, iOS and JavaScript, an api documentation and a rest api.
 
 More hopefully soon ...
